@@ -365,6 +365,14 @@ Passive Features, equipment, or other effects may provide them. All
 available Surges are spent as part of the current card; unused Surges do
 not carry forward.
 
+**Rolling Open:** Sometimes a target's Defense is not known or has not
+been revealed at the time of the roll — this is called rolling open.
+The Success Die and the dice available to generate Surges are still
+identified the same way, but because there is no fixed Defense to test
+the result against, the GM interprets the roll: the GM decides whether
+the Action succeeds and how many of the eligible dice actually generate
+Surges, based on the fiction and the Defense once it is known.
+
 **Mastery:** If you possess more of a card's listed Expertises than the
 card requires, you have Mastery with that card. Mastery provides 1 free
 Surge whenever you use it. Possessing several additional listed
