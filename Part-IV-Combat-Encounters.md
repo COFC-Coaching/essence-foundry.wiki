@@ -274,6 +274,8 @@ function; Reactions do not have Riders.
 
 ### Minimum and Maximum Rolled Dice
 
+> **2026-09-28 draft.** The floor of 2 on a Basic or Rank 0 card's maximum is gone: if your maximum is below the minimum commitment, pay the commitment, roll up to your maximum and burn the rest. See [v0.6 Update Notes](V0.6-Update-Notes#2026-09-28-rules-draft-system-0190).
+
 A Combat Card lists the minimum number of dice that must be rolled.
 Typical ranked requirements scale with Rank:
 
@@ -327,6 +329,8 @@ card unless another rule specifically changes or replaces the cost.
 
 ### Resolving a Combat Card
 
+> **2026-09-28 draft.** Cards now commit dice and pay costs when played and roll only when they resolve, after every response is declared; the sequence below is the older one. See [v0.6 Update Notes](V0.6-Update-Notes#2026-09-28-rules-draft-system-0190).
+
 When using a Combat Card, follow this general sequence:
 
 1. Declare the card.
@@ -347,6 +351,8 @@ specifically says something occurs before, after, or instead of part of
 this sequence, follow the card.
 
 ### The Success Die
+
+> **2026-09-28 draft.** A check may require more than one Success Die; each reserved die must meet the Defense on its own and none of them generates a Surge. See [v0.6 Update Notes](V0.6-Update-Notes#2026-09-28-rules-draft-system-0190).
 
 After rolling, your highest rolled die is the **Success Die**. Compare
 the Success Die against the Defense printed by the card. If the Success
@@ -393,6 +399,8 @@ anything useful.
 
 ### Multi-Target Actions
 
+> **2026-09-28 draft.** The attacker chooses how many Success Dice to reserve before rolling; the same reserved dice are checked against each target's Defense. See [v0.6 Update Notes](V0.6-Update-Notes#2026-09-28-rules-draft-system-0190).
+
 An Action affecting several targets rolls only once. Use the same
 Success Die and Surge results for the entire Action, and compare the
 Success Die separately against the appropriate Defense of every target.
@@ -429,6 +437,8 @@ a magical spell may target whichever Defense best represents how the
 target resists its effect. The printed Resolution is authoritative.
 
 ## Reactions
+
+> **2026-09-28 draft.** Responders commit dice and pay costs without rolling; nobody rolls until the chain closes and resolves in reverse order. See [v0.6 Update Notes](V0.6-Update-Notes#2026-09-28-rules-draft-system-0190).
 
 Reactions allow a character to answer events outside their own Turn. A
 Reaction can only be used when its printed trigger occurs — examples may

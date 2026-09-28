@@ -2,7 +2,7 @@
 
 This wiki mirrors the Essence System rulebook (source of truth: the [essence-system rules repo](https://github.com/COFC-Coaching/essence-system)) so this FoundryVTT system's implementation has a reference to build mechanics against, and so players and GMs can look up rules without leaving GitHub.
 
-The Part pages below mirror the V5 rulebook revision. The rules moved to v0.6 in September 2026; see [v0.6 Update Notes](V0.6-Update-Notes) for the changes the Foundry system now implements (Team Tier, Attribute benefits, Recovery, Adventure endings, enemy construction) until these pages are rewritten.
+The Part pages below mirror the V5 rulebook revision. The rules moved to v0.6 in September 2026; see [v0.6 Update Notes](V0.6-Update-Notes) for the changes the Foundry system now implements (the 2026-09-28 draft's roll-at-resolution card sequence, Success Dice requirements and Adaptability rerolls; Team Tier, Attribute benefits, Recovery, Adventure endings, enemy construction) until these pages are rewritten.
 
 ## Rulebook Parts
 
