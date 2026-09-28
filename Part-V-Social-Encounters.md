@@ -135,14 +135,22 @@ footing, tracked on the same five-box severity track as Core Wounds:
 | Serious | 2 |
 | Critical | 1 |
 
-Core Influence is damaged two ways. It is **damaged involuntarily** when
-a character overextends past what their Temporary Influence can absorb:
-over-promising, calling in too many favors, burning a bridge publicly,
-defaulting on a debt. It can also be **spent voluntarily** — a character
-may choose to mark Core Influence to force through a play beyond their
-means, immediately taking an **Influence Card** matching the severity of
-the box marked (Light, Light, Serious, Serious, Critical), exactly as
-Core Wounds deliver Wound Cards.
+Overextending resolves in three layers, in order. **Ordinary pressure**
+is absorbed by Reach first (up to how much of your Reach isn't already
+committed this Adventure), then by open Temporary Influence slots, and
+only then by Core Influence. An **Influence Breach** — a deliberate,
+knowing overextension rather than an ordinary demand — skips Reach
+entirely and goes straight to Temporary Influence, then Core Influence.
+Reach does not shrink as it absorbs pressure; instead, the game records
+the accumulated pressure against it, the same way Resilience resets each
+Turn rather than being spent down permanently.
+
+Whichever layer a mark finally lands on, filling a Core Influence box
+delivers an **Influence Consequence Card** matching the severity of the
+box marked (Light, Light, Serious, Serious, Critical), exactly as Core
+Wounds deliver Wound Cards. Once every Core Influence box is filled, the
+GM adjudicates any further consequence directly — V6 does not define a
+mechanical track beyond Critical.
 
 As Injuries accumulate, they impose escalating social and financial
 consequences. Doors that used to open no longer do, former allies grow
@@ -171,22 +179,22 @@ do shape the baseline a character starts from within it.
 
 ### Recovery
 
-Temporary Influence slots and Core Influence Injuries recover over time,
-tied to their severity:
-
-| Severity | Recovery Time |
-|---|---|
-| Minor use / Light Injury | 1 day |
-| Major use / Serious Injury | 1 week |
-| Critical use / Critical Injury | 1 month |
+Essence does not use a universal day/week/month recovery schedule for
+Influence. A Temporary Influence slot reopens and a Core Influence
+Injury heals through the same Recovery activity used for Wounds, and
+through whatever repair requirement is printed on the Influence
+Consequence Card attached to that Injury — Downtime work, a fictional
+opportunity, or another cost the Card itself names. There is no fixed
+universal timer to consult instead.
 
 ### Roleplaying Recovery
 
 Downtime activities that align with a character's skills and the
-narrative can shorten these timeframes. These activities should be
-agreed upon with the GM and completed successfully to count.
+narrative can help satisfy a Consequence Card's repair requirement.
+These activities should be agreed upon with the GM and completed
+successfully to count.
 
-**Minor Use / Light Injury Recovery (1 Day):**
+**Minor Use / Light Injury Recovery:**
 
 - *Performance or Service:* Use Leadership or a performance toolkit to
   earn quick standing from an audience or employer.
@@ -194,7 +202,7 @@ agreed upon with the GM and completed successfully to count.
 - *Negotiating a Favor:* Convince a contact to forgive a debt or provide
   free supplies for a limited time.
 
-**Major Use / Serious Injury Recovery (1 Week):**
+**Major Use / Serious Injury Recovery:**
 
 - *Bartering and Networking:* Trade high-value items for essentials,
   cutting down on long-term strain.
@@ -203,7 +211,7 @@ agreed upon with the GM and completed successfully to count.
 - *Securing a Patron:* Gain temporary support from a noble, guild, or
   organization in exchange for a favor or service.
 
-**Critical Use / Critical Injury Recovery (1 Month):**
+**Critical Use / Critical Injury Recovery:**
 
 - *Embarking on a Side Quest:* Complete a dedicated mission to recover
   standing, such as retrieving stolen goods or raiding a treasure hoard.
@@ -261,17 +269,21 @@ advantages: faster recovery, access to rare items, regional standing.
 Temporary Influence to craft or trade for rare goods, using materials
 and connections built up through play.
 
-### Collaborative Influence Pooling
+### Contributing to a Shared Goal
 
 Some goals exceed what a single character's Influence can cover: funding
-a guildhall, uniting a fractured faction, chartering an expedition. Party
-members can pool Temporary Influence slots toward a shared goal.
+a guildhall, uniting a fractured faction, chartering an expedition. V6
+does not use a separate pooling mechanic for this — each contributing
+character resolves their own contribution individually, through the
+same Reach → Temporary Influence → Core Influence sequence any other
+overextension uses.
 
-- Each contributing character spends Temporary Influence slots
-  proportional to their Character Tier.
-- A character who contributes beyond what their Temporary Influence can
-  absorb takes a Core Influence Injury as a result, the same way
-  overspending in any other context does.
+- Each contributing character spends against their own Reach and
+  Temporary Influence first, exactly as any other ordinary pressure
+  would be absorbed.
+- A character who contributes beyond what their own Reach and Temporary
+  Influence can absorb takes a Core Influence Injury as a result, the
+  same way overspending in any other context does.
 - Characters who can't contribute financially can still support the
   effort narratively (labor, connections, information), avoiding any
   Injury.
@@ -281,22 +293,25 @@ members can pool Temporary Influence slots toward a shared goal.
 
 **Example, Rebuilding a Guildhall.** The party wants to establish a
 guildhall representing a major investment beyond their Tier. The
-highest-Tier character contributes the bulk of the cost and takes a
-Serious Influence Injury as a result. A mid-Tier character contributes
-what they can and takes a Light Injury. A lower-Tier character, unable to
-contribute financially without risking a Critical Injury, instead works
-with local laborers and architects to add non-monetary value, avoiding
-damage entirely while still meaningfully contributing to the goal.
+highest-Tier character contributes the bulk of the cost; it exceeds
+their Reach and open Temporary Influence, so they take a Serious
+Influence Injury. A mid-Tier character contributes what their own Reach
+and Temporary Influence can absorb and takes no Injury at all. A
+lower-Tier character, unable to contribute financially without risking a
+Critical Injury, instead works with local laborers and architects to add
+non-monetary value, avoiding damage entirely while still meaningfully
+contributing to the goal.
 
 **Example, Rallying a Fractured Kingdom.** The party needs to unite
 several regional leaders against a common threat, a goal well beyond any
-single character's scope. A high-Tier noble spends a Temporary Influence
-slot and takes a Light Injury making the opening overture. A bard
-contributes narrative support, inspiring the assembled leaders through
-performance without spending a slot. A lower-Tier rogue spends their own
-slot spreading favorable rumors ahead of the meeting. The combined
-effort, mechanical and narrative, is what the GM weighs in adjudicating
-the outcome, not a single pooled number.
+single character's scope. A high-Tier noble's own Reach absorbs most of
+the opening overture's cost, with only a small Temporary Influence spend
+beyond it. A bard contributes narrative support, inspiring the assembled
+leaders through performance without spending anything mechanical. A
+lower-Tier rogue's contribution outstrips their own Reach and Temporary
+Influence, marking a Light Injury. The combined effort, mechanical and
+narrative, is what the GM weighs in adjudicating the outcome — there is
+no single pooled number to track.
 
 **Example, Overcoming Stigma.** A character whose Species carries social
 stigma performs a public act of heroism. Rather than spending a slot,

@@ -6,7 +6,7 @@ This part guides you through creating an Essence character from concept
 to completion. The steps follow the order of the character sheet,
 beginning with your character's identity and advancing through
 Attributes, Wounds, combat abilities, Influence, Non-Combat
-capabilities, Passive Features, and Signature Equipment.
+capabilities, Passive Features, and Inventory.
 
 Complete these steps in order when creating your first character. Later
 chapters explain each choice and mechanic in greater detail, while this
@@ -73,7 +73,7 @@ alternative when none of the existing options fit.
 shapes your character's combat capabilities. It may reflect
 extraordinary training, supernatural power, unusual physiology, or an
 aptitude for blending disciplines that are normally separate. Your
-Distinction also determines which restricted Combat Skills you may
+Distinction also determines which restricted Combat Styles you may
 access. Gestalt, Magecraft, Psionics, Ritualism, and Calling each
 require the corresponding Distinction before you may invest Skill Points
 in them.
@@ -107,7 +107,7 @@ accumulated bookkeeping.
 
 Each Level grants **one point to spend in the Skill Tree**. That is the
 entire effect of gaining a Level---the Skill Tree determines whether that
-point becomes an Action Card, a Combat Skill Point, an Attribute Point,
+point becomes an Action Card, a Combat Style Point, an Attribute Point,
 or another node within its structure.
 
 Every 10 Levels, a character gains a Tier. Advancing in Tier modifies
@@ -116,8 +116,8 @@ three things:
 - **Reach.** Tier determines the scale of a character's purchases,
   favors, and social leverage, as described under Influence.
 
-- **Signature Equipment.** Tier determines how many Signature Items a
-  character can maintain, as described under Signature Equipment.
+- **Inventory.** Tier determines how many Inventory Items a
+  character can maintain, as described under Inventory.
 
 - **Dice pools.** A character's Action Pool and Reaction Pool are both
   equal to **5 + Tier**.
@@ -177,23 +177,23 @@ character creation.
 Record your **Resilience** in this section as well. Resilience
 represents how much damage your character can ignore each turn before
 suffering Wounds. Most characters begin with a Resilience of 0, though
-Passive Features and Signature Equipment may increase it later in the
+Passive Features and Inventory may increase it later in the
 creation process.
 
-### Step 5: Combat Skills
+### Step 5: Combat Styles
 
-The Combat section determines how your character fights. Combat Skills
+The Combat section determines how your character fights. Combat Styles
 establish the disciplines in which they are trained, Expertises
 represent more focused areas of mastery, and Combat Cards define the
 Actions and Reactions available to them during play.
 
-Every Combat Skill begins at 0. Distribute 5 Combat Skill Points among
-the nine Combat Skills, with no individual Skill beginning above 2.
+Every Combat Style begins at 0. Distribute 5 Combat Style Points among
+the nine Combat Styles, with no individual Style beginning above 2.
 Prowess, Ballistics, Cunning, and Leadership are broadly available,
 while Gestalt, Magecraft, Psionics, Ritualism, and Calling require their
 corresponding Distinctions.
 
-Choose 4 Expertises and assign each one to a Combat Skill in which you
+Choose 4 Expertises and assign each one to a Combat Style in which you
 possess at least 1 point, however you may not have more Expertises in a
 skill than you have ranks. Expertises represent specialized training
 within a broader Skill and help qualify your character for more focused
@@ -206,7 +206,7 @@ your turn and Reactions used outside it.
 
 Combat Cards range from **Rank 0 to Rank 5**. Rank 0 cards are
 fundamental techniques: they require no Expertise and may normally be
-used even with a Combat Skill at Rank 0. Restricted Combat Skills remain
+used even with a Combat Style at Rank 0. Restricted Combat Styles remain
 an exception---you cannot select or use their Rank 0 cards unless you
 possess the Distinction that unlocks that Skill. Higher-Rank cards
 represent increasingly advanced techniques, with Rank 5 cards providing
@@ -292,14 +292,14 @@ Also record any permanent special **Senses** provided by your
 character's Species or other features. Ordinary senses do not need to be
 listed unless a rule meaningfully changes them.
 
-### Step 9: Signature Equipment
+### Step 9: Inventory
 
-Signature Equipment represents the possessions your character reliably
+Inventory represents the possessions your character reliably
 carries, maintains, and keeps ready for use. These are the weapons,
 armor, Foci, tools, kits, and other items that help define the character
 mechanically from one adventure to the next.
 
-Most characters begin with a **Signature Equipment Limit of 4**, though
+Most characters begin with an **Inventory Limit of 4**, though
 Passive Features and other upgrades may increase it. Choose a number of
 items up to your Limit. Each item also has an availability, and you may
 only select equipment whose availability does not exceed your Reach.
@@ -312,14 +312,14 @@ in character creation.
 ### Step 10: Finalize Your Character
 
 Review the completed character sheet from beginning to end. Apply any
-remaining bonuses or penalties from Passive Features and Signature
-Equipment, then confirm your final Resources, Defenses, Resilience,
+remaining bonuses or penalties from Passive Features and your
+Inventory, then confirm your final Resources, Defenses, Resilience,
 Reach, Movement, Senses, Base Action Pool, and other derived values.
 
-Check that every restricted Combat Skill is supported by the appropriate
-Distinction, each Expertise belongs to a Combat Skill rated at least 1,
+Check that every restricted Combat Style is supported by the appropriate
+Distinction, each Expertise belongs to a Combat Style rated at least 1,
 and every Combat Card meets its printed requirements. Confirm that the
-total cost of your Signature Equipment does not exceed your Limit and
+total cost of your Inventory does not exceed your Limit and
 that no item has an availability greater than your Reach.
 
 Finally, compare the completed character to the concept you formed at
@@ -342,7 +342,7 @@ sustains them beyond ordinary life.
 
 Species determines the physical and essential qualities a character
 possesses before training and upbringing are considered. It may affect
-Movement, Senses, biological needs, environmental adaptations, and other
+Movement, Senses, biological needs, environmental traits, and other
 capabilities rooted in the character's body or fundamental nature.
 
 Species does not determine personality, culture, morality, profession,
@@ -355,7 +355,7 @@ strongly shape their combat style.
 Species should make characters meaningfully different without
 determining their role. A Feyborn warrior, scholar, and diplomat should
 all remain possible. A Deathless character should not be forced toward a
-particular Combat Skill, and a Construct should not automatically be the
+particular Combat Style, and a Construct should not automatically be the
 strongest defensive choice. Species provide unusual tools and physical
 qualities; the rest of character creation determines how those qualities
 are used.
@@ -374,23 +374,23 @@ Character Information section. You may also record a more specific
 lineage or Subspecies when appropriate.
 
 Each Species provides a defining **Nature** and a selection of
-**Adaptations**. Nature represents the fundamental quality shared by
-members of that Species, while Adaptations represent the particular
+**Traits**. Nature represents the fundamental quality shared by
+members of that Species, while Traits represent the particular
 body, lineage, or inherited traits of the individual character.
 
 Unless a Species says otherwise, every character has a Movement of 10
 units, possesses ordinary senses appropriate to their body, and chooses
-one Adaptation from their Species. Record the character's Nature and
-chosen Adaptation in the Passive Features section, along with any
+one Trait from their Species. Record the character's Nature and
+chosen Trait in the Passive Features section, along with any
 changes to Movement or permanent Senses.
 
 Mortal-Kin are the primary exception. They possess no shared
-supernatural Nature and instead choose two smaller Adaptations
+supernatural Nature and instead choose two smaller Traits
 representing their varied physiology.
 
 Species do not normally modify Attributes, Resources, Defenses, Combat
 Skill Points, Expertises, Combat Card selections, Base Action Pool,
-Reach, or Signature Equipment Limit. Those values belong to other parts
+Reach, or Inventory Limit. Those values belong to other parts
 of character creation and should only be changed by a Species when its
 rules explicitly say so.
 
@@ -408,9 +408,9 @@ connection changes their abilities rather than their underlying biology.
 
 **Movement:** 10 units.\
 **Senses:** Normal.\
-**Nature --- Adaptive Physiology:** Choose two Mortal Adaptations.
+**Nature --- Adaptive Physiology:** Choose two Mortal Traits.
 
-### Mortal Adaptations
+### Mortal Traits
 
 **Compact Frame:** You may move through spaces occupied by substantially
 larger creatures, though you cannot end your movement in an occupied
@@ -470,9 +470,9 @@ changelings of fey origin, and shadow-touched peoples.
 **Senses:** Normal.\
 **Nature --- Between Places:** You may move through spaces occupied by
 other creatures, though you cannot end your movement in an occupied
-space. Choose one Feyborn Adaptation.
+space. Choose one Feyborn Trait.
 
-### Feyborn Adaptations
+### Feyborn Traits
 
 **Dreamtouched:** You remain aware of your surroundings while resting.
 The first time each scene an effect alters your perception, memory,
@@ -490,7 +490,7 @@ reveal inconsistencies.
 **Glimmerwing:** You possess wings or another supernatural means of
 controlled descent. While falling, you may glide using your full
 Movement and may Dash normally. You cannot gain height through this
-Adaptation or remain airborne without descending.
+Trait or remain airborne without descending.
 
 **Greenstep:** Natural vegetation, undergrowth, mud, roots, and similar
 natural terrain do not count as difficult terrain for you. You also gain
@@ -534,9 +534,9 @@ concealed concentration of it within 2 units, provided it is not
 contained behind a sealed supernatural barrier. This does not protect
 you from attacks or other hostile effects.
 
-Choose one Planarborn Adaptation.
+Choose one Planarborn Trait.
 
-### Planarborn Adaptations
+### Planarborn Traits
 
 **Aegis of Origin:** Gain one narrow Resistance associated with your
 Origin. The Resistance must be approved by the GM and cannot apply to an
@@ -567,7 +567,7 @@ maintain only one altered space at a time.
 
 **Planar Vessel:** Once per adventure, when you would spend the final
 point of one of your Resources, retain 1 point instead. The Resource
-must be chosen when you select this Adaptation and should reflect your
+must be chosen when you select this Trait and should reflect your
 Origin.
 
 ### Beastfolk
@@ -588,9 +588,9 @@ creatures and objects cannot remain Hidden from you when that Sense
 could reasonably detect them and no sealed barrier blocks it. You may
 also follow fresh trails using that Sense without specialized equipment.
 
-Choose one Beastfolk Adaptation.
+Choose one Beastfolk Trait.
 
-### Beastfolk Adaptations
+### Beastfolk Traits
 
 **Burrower:** Gain Burrow 5 through loose soil, sand, snow, or similarly
 workable material. You cannot burrow through solid stone, worked
@@ -600,18 +600,18 @@ flooring, or reinforced structures.
 remain secured to it without using your hands.
 
 **Glider:** While falling, you may glide using your full Movement and
-may Dash normally. You cannot gain height through this Adaptation or
+may Dash normally. You cannot gain height through this Trait or
 remain airborne without descending.
 
 **Natural Armament:** Choose claws, horns, fangs, a tail, mandibles, or
 another natural weapon. It counts as a basic one-handed weapon, does not
-count against your Signature Equipment Limit, and cannot be disarmed.
+count against your Inventory Limit, and cannot be disarmed.
 You must leave one hand or equivalent limb free while using it.
 
 **Prehensile Limb:** You possess a tail, trunk, secondary arm, or
 similar limb. It may hold and use one small Off-Hand item with a cost of
 1 that is not a weapon or shield. The item still counts against your
-Signature Equipment Limit, and the limb does not grant additional
+Inventory Limit, and the limb does not grant additional
 Actions.
 
 **Quadrupedal Frame:** Increase your Movement to 12 while no more than
@@ -647,16 +647,16 @@ allowing you to ignite or extinguish tinder, chill or warm a small
 object, scatter loose material, produce light, create a sharp sound, or
 cause another comparable environmental effect.
 
-Choose one Dragonkin Adaptation.
+Choose one Dragonkin Trait.
 
-### Dragonkin Adaptations
+### Dragonkin Traits
 
 **Burrowing Claws:** Gain Burrow 5 through loose earth, sand, snow, or
 similarly workable material.
 
 **Draconic Armament:** Choose claws, horns, fangs, or a tail as a
 natural weapon. It counts as a basic one-handed weapon, does not count
-against your Signature Equipment Limit, and cannot be disarmed. You must
+against your Inventory Limit, and cannot be disarmed. You must
 leave one hand or equivalent limb free while using it.
 
 **Hoard Sense:** After handling an object for one minute, you may claim
@@ -673,14 +673,14 @@ Damage by 1. This protection does not prevent Breach.
 **Tail Balance:** Ignore the first unit of difficult terrain you cross
 each turn and reduce involuntary movement against you by 1 unit.
 
-**True Breath:** Once per scene, release your Draconic Lineage in a
+**True Breath:** Once per Encounter, release your Draconic Lineage in a
 2-unit cone. You may make the affected spaces difficult terrain, clear
 ordinary smoke or loose material from them, or create an appropriate
-visual obstruction until the start of your next turn. This Adaptation
+visual obstruction until the start of your next turn. This Trait
 does not directly cause Damage.
 
 **Wings:** While falling, you may glide using your full Movement and may
-Dash normally. You cannot gain height through this Adaptation or remain
+Dash normally. You cannot gain height through this Trait or remain
 airborne without descending.
 
 ### Tideborn
@@ -700,12 +700,12 @@ and water and function normally while submerged. Ordinary water
 pressure, currents, and temperature within habitable depths do not
 impair you.
 
-Choose one Tideborn Adaptation.
+Choose one Tideborn Trait.
 
-### Tideborn Adaptations
+### Tideborn Traits
 
 **Adhesive Limbs:** Gain Climb 10 through suckers, gripping pads, hooked
-limbs, or a similar adaptation. You may remain secured to a surface
+limbs, or a similar trait. You may remain secured to a surface
 without using your hands.
 
 **Bioluminescence:** You may produce or suppress light from your body.
@@ -728,7 +728,7 @@ accommodate your equipment and may move through spaces occupied by other
 creatures. You cannot end your movement in an occupied space or pass
 through sealed barriers.
 
-**Ink Cloud:** Once per scene while submerged, create a 1-unit area of
+**Ink Cloud:** Once per Encounter while submerged, create a 1-unit area of
 opaque ink adjacent to you. Ordinary sight cannot pass through the area.
 The cloud remains until the start of your next turn or until dispersed
 by a strong current.
@@ -755,9 +755,9 @@ stable surface. While Rooted, your Movement is 0 and involuntary
 movement against you is reduced by 2 units. You may cease being Rooted
 at the start of your turn.
 
-Choose one Verdant Adaptation.
+Choose one Verdant Trait.
 
-### Verdant Adaptations
+### Verdant Traits
 
 **Blooming:** At the beginning of each adventure, produce one simple
 organic Temporary Item with Availability 1. It may be food, medicine
@@ -782,14 +782,14 @@ effect would disable one of your limbs or Senses, that limb or Sense
 remains functional until the end of the current scene. Minor lost body
 parts regrow during recovery.
 
-**Spore Cloud:** Once per scene, create a 1-unit area of spores, pollen,
+**Spore Cloud:** Once per Encounter, create a 1-unit area of spores, pollen,
 or drifting growth adjacent to you. The area blocks ordinary sight until
 the start of your next turn.
 
 **Symbiotic Growth:** You possess an additional vine, tendril, branch,
 or symbiotic organism. It may hold and use one small Off-Hand item with
 a cost of 1 that is not a weapon or shield. The item still counts
-against your Signature Equipment Limit, and the growth does not grant
+against your Inventory Limit, and the growth does not grant
 additional Actions.
 
 **Vine-Limbed:** Gain Climb 10. You may remain secured to a suitable
@@ -810,12 +810,16 @@ do not sleep in the ordinary manner. Ordinary biological diseases and
 poisons do not affect you, though you must still rest and recover
 normally.
 
-When your Critical Wound activates the Death Tracker, increase its
-starting value by 1.
+Your Death Track ends at 7 instead of 5 — not a higher starting value,
+a wider track. Your Core Wound track still has only five spaces: when
+all five first fill, you become Dying at 0/7, and reaching 7 causes
+death. Advancement of the Death Track, exertion while Dying, additional
+Wounds, Stabilization, retained progress, and recovery otherwise all
+follow the normal rules.
 
-Choose one Deathless Adaptation.
+Choose one Deathless Trait.
 
-### Deathless Adaptations
+### Deathless Traits
 
 **Borrowed Life:** After one minute of preparation, you may imitate the
 visible signs of life, including warmth, breathing, coloration, and a
@@ -843,7 +847,7 @@ through solid walls and sealed barriers.
 **Stitched Form:** You possess an additional arm, skeletal limb,
 tendril, or other appendage. It may hold and use one small Off-Hand item
 with a cost of 1 that is not a weapon or shield. The item still counts
-against your Signature Equipment Limit, and the limb does not grant
+against your Inventory Limit, and the limb does not grant
 additional Actions.
 
 **Uncanny Stillness:** You can remain motionless indefinitely and
@@ -886,13 +890,13 @@ movement against you is reduced to 0. You may release the anchor at the
 start of your turn.
 
 **Integrated Tool:** Choose one ordinary Non-Combat toolkit and
-incorporate it into your body. It does not count against your Signature
-Equipment Limit, cannot be disarmed, and remains available whenever the
+incorporate it into your body. It does not count against your
+Inventory Limit, cannot be disarmed, and remains available whenever the
 relevant parts of your body are functional.
 
 **Internal Compartment:** Choose one small Other Equipment item with a
 cost of 1 whose Availability does not exceed your Reach. While installed
-inside your body, it does not count against your Signature Equipment
+inside your body, it does not count against your Inventory
 Limit and is not discovered through casual observation. You may replace
 it during significant downtime.
 
@@ -914,7 +918,7 @@ detect them.
 **Utility Limb:** You possess an additional arm, tool mount, cable, or
 similar mechanism. It may hold and use one small Off-Hand item with a
 cost of 1 that is not a weapon or shield. The item still counts against
-your Signature Equipment Limit, and the limb does not grant additional
+your Inventory Limit, and the limb does not grant additional
 Actions.
 
 ## Heritage
@@ -984,7 +988,7 @@ garrison.
 
 **Legacy --- Quartermaster's Due:** You may select one Main-Hand,
 Off-Hand, or Armor item whose Availability is no more than 1 higher than
-your Reach. The item still counts against your Signature Equipment
+your Reach. The item still counts against your Inventory
 Limit. You may replace it at the end of an adventure or during
 significant downtime.
 
@@ -1037,7 +1041,7 @@ You grew up in a smithy, workshop, mill, studio, construction yard, or
 another household centered on skilled production.
 
 **Legacy --- Inherited Tools:** Choose one ordinary toolkit during
-character creation. It does not count against your Signature Equipment
+character creation. It does not count against your Inventory
 Limit. You may replace this item at the end of any adventure or during
 significant downtime.
 
@@ -1144,11 +1148,11 @@ Distinctions represent the qualities that make characters mechanically
 distinct. A Distinction may reflect exceptional training, an innate
 supernatural capability, or unusual breadth across several disciplines.
 Choosing one is among the most important decisions in character creation
-because it establishes a character's primary Combat Skill emphasis, may
-unlock a restricted Combat Skill, and grants an Origin Benefit that
+because it establishes a character's primary Combat Style emphasis, may
+unlock a restricted Combat Style, and grants an Origin Benefit that
 shapes how the character plays from the beginning of the game.
 
-Nine Distinctions correspond to the nine Combat Skills. The Physical
+Nine Distinctions correspond to the nine Combat Styles. The Physical
 Distinctions are Athlete, Marksman, and Gifted. The Mental Distinctions
 are Strategist, Psyker, and Arcanist. The Spiritual Distinctions are
 Orator, Invoker, and Summoner. A tenth Distinction, Dilettante, supports
@@ -1176,7 +1180,7 @@ Distinction selected during character creation. A second Distinction
 acquired later grants its Distinction Benefit but not its Origin
 Benefit.
 
-A Distinction's **Key Combat Skill** identifies the Combat Skill most
+A Distinction's **Key Combat Style** identifies the Combat Style most
 closely associated with it. Its **Primary Attribute** describes the
 Attribute most commonly associated with its themes and abilities, but
 provides no automatic mechanical bonus.
@@ -1189,7 +1193,7 @@ brawlers, duelists, soldiers, martial artists, bodyguards, or any other
 characters whose combat identity begins with what their bodies can
 accomplish.
 
-**Key Combat Skill:** Prowess\
+**Key Combat Style:** Prowess\
 **Primary Attribute:** Vigor
 
 **Distinction Benefit:** Gain one additional Prowess Expertise and two
@@ -1208,7 +1212,7 @@ archers, snipers, gunslingers, siege specialists, or any other
 combatants who rely on distance, precision, and careful target
 selection.
 
-**Key Combat Skill:** Ballistics\
+**Key Combat Style:** Ballistics\
 **Primary Attribute:** Grace
 
 **Distinction Benefit:** Gain one additional Ballistics Expertise and
@@ -1228,10 +1232,10 @@ than something learned through study or ritual. They unleash these
 qualities through powerful transformations, quickly moving from one form
 to another and filling whatever role is most needed in the moment.
 
-**Key Combat Skill:** Gestalt\
+**Key Combat Style:** Gestalt\
 **Primary Attribute:** Might
 
-**Distinction Benefit:** Gain access to the Gestalt Combat Skill. If
+**Distinction Benefit:** Gain access to the Gestalt Combat Style. If
 this Distinction is acquired later, gain access to Gestalt, gain 2 pips
 in it, then gain one additional Gestalt Expertise and two additional
 Gestalt Action Cards.
@@ -1247,7 +1251,7 @@ happen before it occurs. Their advantage comes from preparing responses,
 limiting enemy choices, and turning predictable behavior into
 exploitable openings.
 
-**Key Combat Skill:** Cunning\
+**Key Combat Style:** Cunning\
 **Primary Attribute:** Resolve
 
 **Distinction Benefit:** Gain one additional Cunning Expertise and two
@@ -1266,10 +1270,10 @@ abilities may manifest as telekinetic force, mental influence, expanded
 perception, projected thought, or other expressions of focused
 consciousness.
 
-**Key Combat Skill:** Psionics\
+**Key Combat Style:** Psionics\
 **Primary Attribute:** Intellect
 
-**Distinction Benefit:** Gain access to the Psionics Combat Skill. If
+**Distinction Benefit:** Gain access to the Psionics Combat Style. If
 this Distinction is acquired later, gain access to Psionics, gain 2 pips
 in it, then gain one additional Psionics Expertise and two additional
 Psionics Action Cards.
@@ -1284,10 +1288,10 @@ constructed, and refined. Their actions create magical components that
 interact with later actions, allowing them to build increasingly complex
 effects.
 
-**Key Combat Skill:** Magecraft\
+**Key Combat Style:** Magecraft\
 **Primary Attribute:** Acuity
 
-**Distinction Benefit:** Gain access to the Magecraft Combat Skill. If
+**Distinction Benefit:** Gain access to the Magecraft Combat Style. If
 this Distinction is acquired later, gain access to Magecraft, gain 2
 pips in it, then gain one additional Magecraft Expertise and two
 additional Magecraft Action Cards.
@@ -1305,7 +1309,7 @@ personal action. Orators are rarely removed from the fighting; they
 place themselves where their direction and example have the greatest
 effect.
 
-**Key Combat Skill:** Leadership\
+**Key Combat Style:** Leadership\
 **Primary Attribute:** Presence
 
 **Distinction Benefit:** Gain one additional Leadership Expertise and
@@ -1329,10 +1333,10 @@ those Rites are fulfilled. Their strength comes from preparation,
 prediction, and maintaining the right combination of effects as the
 encounter changes.
 
-**Key Combat Skill:** Ritualism\
+**Key Combat Style:** Ritualism\
 **Primary Attribute:** Adaptability
 
-**Distinction Benefit:** Gain access to the Ritualism Combat Skill. If
+**Distinction Benefit:** Gain access to the Ritualism Combat Style. If
 this Distinction is acquired later, gain access to Ritualism, gain 2
 pips in it, then gain one additional Ritualism Expertise and two
 additional Ritualism Action Cards.
@@ -1351,10 +1355,10 @@ overwhelming combat power to the battlefield. Summoners combine the role
 of a traditional supporter with that of a combatant whose power comes
 from standing aside and allowing their bond to take the field.
 
-**Key Combat Skill:** Calling\
+**Key Combat Style:** Calling\
 **Primary Attribute:** Anima
 
-**Distinction Benefit:** Gain access to the Calling Combat Skill. If
+**Distinction Benefit:** Gain access to the Calling Combat Style. If
 this Distinction is acquired later, gain access to Calling, gain 2 pips
 in it, then gain one additional Calling Expertise and two additional
 Calling Action Cards.
@@ -1370,14 +1374,14 @@ reach for. While another character may possess one extraordinary
 specialty, a Dilettante keeps several strong options ready and adapts to
 what the situation actually requires.
 
-Dilettante unlocks no restricted Combat Skill and may only be selected
+Dilettante unlocks no restricted Combat Style and may only be selected
 during character creation.
 
-**Key Combat Skill:** None\
+**Key Combat Style:** None\
 **Primary Attribute:** None
 
-**Distinction Benefit:** Whenever you gain a pip in a Combat Skill, also
-gain one Action Card of that Rank or lower for that Combat Skill.
+**Distinction Benefit:** Whenever you gain a pip in a Combat Style, also
+gain one Action Card of that Rank or lower for that Combat Style.
 
 **Origin Benefit --- Broad Reserves:** Increase your maximum Stamina,
 Focus, and Mana by 5 each.
@@ -1509,7 +1513,7 @@ Calculate each Resource separately:
 -   **Mana:** 2 + the two highest Spiritual Attributes
 
 Characters normally begin play with each Resource filled to its maximum.
-Passive Features, Signature Equipment, and other explicit effects may
+Passive Features, Inventory, and other explicit effects may
 modify these values afterward.
 
 ### Defenses
@@ -1545,20 +1549,20 @@ character's primary means of avoiding harm. Reactions provide active
 defense, while Resilience and Temporary Wounds protect the character
 after damage is caused.
 
-## Combat Skills
+## Combat Styles
 
-Combat Skills represent the disciplines a character uses during
+Combat Styles represent the disciplines a character uses during
 structured combat. They determine how many dice a character can commit
 to an action, which Combat Cards they may learn, and which Specialty
 mechanics they can use. **Expertises** represent focused training within
 those disciplines, allowing characters to qualify for specialized Combat
 Cards and develop Mastery over particular techniques.
 
-Every character has nine Combat Skills divided evenly among the
+Every character has nine Combat Styles divided evenly among the
 Physical, Mental, and Spiritual domains.
 
   -----------------------------------------------------------------------
-  **Domain**       **Combat Skills**
+  **Domain**       **Combat Styles**
   ---------------- ------------------------------------------------------
   Physical         Prowess, Ballistics, Gestalt
 
@@ -1567,20 +1571,20 @@ Physical, Mental, and Spiritual domains.
   Spiritual        Leadership, Ritualism, Calling
   -----------------------------------------------------------------------
 
-Each Combat Skill supports a different approach to combat and possesses
+Each Combat Style supports a different approach to combat and possesses
 its own Specialty mechanic. Full descriptions of the Skills, their
 Expertises, and their Specialty mechanics appear in Part III.
 
-### Combat Skill Ranks
+### Combat Style Ranks
 
-Combat Skills are rated from **Rank 0 to Rank 5**. Rank 0 represents an
+Combat Styles are rated from **Rank 0 to Rank 5**. Rank 0 represents an
 untrained character, while higher ranks represent increasing capability
 within that discipline.
 
-A Combat Skill's Rank determines how many Skill Dice it contributes to a
+A Combat Style's Rank determines how many Skill Dice it contributes to a
 Combat roll:
 
-| Combat Skill Rank | Skill Dice |
+| Combat Style Rank | Skill Dice |
 | --- | --- |
 | 0 | 2 |
 | 1 | 2 |
@@ -1589,12 +1593,12 @@ Combat roll:
 | 4 | 5 |
 | 5 | 6 |
 
-When an action resolves using Combat Skill + Attribute, the Combat Skill
+When an action resolves using Combat Style + Attribute, the Combat Style
 contributes the Skill Dice shown above and the Attribute contributes
 dice equal to its rating. Dice burned, consumed without being rolled, or
 otherwise committed through a special rule are handled separately.
 
-A Combat Skill's Rank also helps determine which Combat Cards the
+A Combat Style's Rank also helps determine which Combat Cards the
 character qualifies to learn. Increasing a Skill does not automatically
 grant new attacks or abilities; those techniques are represented by
 Combat Cards.
@@ -1604,21 +1608,21 @@ Rank 0. This allows anyone to swing a weapon, fire a basic ranged
 attack, defend themselves, or perform other basic combat actions without
 specialized training.
 
-Restricted Combat Skills are the exception. A character cannot use that
+Restricted Combat Styles are the exception. A character cannot use that
 Skill or its Combat Cards---even Rank 0 cards---without first possessing
 the Distinction that unlocks it.
 
-### Assigning Combat Skill Points
+### Assigning Combat Style Points
 
-During character creation, distribute **5 Combat Skill Points** among
-the nine Combat Skills. No individual Combat Skill may begin above Rank
+During character creation, distribute **5 Combat Style Points** among
+the nine Combat Styles. No individual Combat Style may begin above Rank
 2, and any Skill may remain at Rank 0.
 
 Prowess, Ballistics, Cunning, and Leadership are available to every
 character.
 
 Gestalt, Magecraft, Psionics, Ritualism, and Calling are **restricted
-Combat Skills** and require the corresponding Distinction before points
+Combat Styles** and require the corresponding Distinction before points
 may be assigned to them or their Combat Cards may be used.
 
 **Gestalt** requires Gifted.\
@@ -1627,7 +1631,7 @@ may be assigned to them or their Combat Cards may be used.
 **Ritualism** requires Invoker.\
 **Calling** requires Summoner.
 
-A Distinction unlocks its restricted Combat Skill but does not
+A Distinction unlocks its restricted Combat Style but does not
 automatically grant points in that Skill unless the Distinction
 specifically says otherwise. Distinctions may also grant additional
 Expertises or Combat Cards beyond the character's normal selections.
@@ -1635,16 +1639,16 @@ Expertises or Combat Cards beyond the character's normal selections.
 ### Expertises
 
 Expertises are keywords representing specialized training within a
-Combat Skill. The Skill identifies the broad discipline a character
+Combat Style. The Skill identifies the broad discipline a character
 practices, while its Expertises describe the particular methods, styles,
 powers, or applications they have developed within it.
 
 During character creation, choose **4 Expertises**. Each Expertise must
-belong to a Combat Skill in which the character has at least 1 point. A
+belong to a Combat Style in which the character has at least 1 point. A
 character cannot assign an Expertise to a Skill that remains at Rank 0.
 
 There is no limit to how many of these Expertises may belong to the same
-eligible Combat Skill. A specialist may concentrate several Expertises
+eligible Combat Style. A specialist may concentrate several Expertises
 within one Skill, while a generalist may distribute them across several
 Skills.
 
@@ -1665,14 +1669,14 @@ Skill is Rank 0. Universal Basic Combat Cards fall into this category
 and are available to every character.
 
 Skill-specific Rank 0 cards follow the same rules, but a Rank 0 card
-belonging to a restricted Combat Skill still requires the Distinction
+belonging to a restricted Combat Style still requires the Distinction
 that unlocks that Skill.
 
 As Card Rank increases, techniques become more specialized and powerful.
-Higher-Rank cards may require greater Combat Skill ranks, specific
+Higher-Rank cards may require greater Combat Style ranks, specific
 Expertises, higher Tier, greater resource or dice commitments, or other
 prerequisites. **Rank 5 cards represent the strongest and most demanding
-techniques within a Combat Skill**, carrying correspondingly significant
+techniques within a Combat Style**, carrying correspondingly significant
 requirements and costs.
 
 A card's Rank therefore does not simply measure raw damage or
@@ -1697,8 +1701,8 @@ the individual card:
 
 Every Combat Card lists the requirements that must be met before a
 character can learn or use it. Depending on the card, these may include
-a minimum Combat Skill Rank, one or more Expertises, a minimum Tier,
-access to a restricted Combat Skill, or another prerequisite.
+a minimum Combat Style Rank, one or more Expertises, a minimum Tier,
+access to a restricted Combat Style, or another prerequisite.
 
 A character must meet every printed requirement unless a rule explicitly
 says otherwise.
@@ -1750,7 +1754,7 @@ A starting character should have a dependable way to affect enemies, at
 least one defensive option, and useful alternatives for situations in
 which their preferred tactic is unavailable. Their selections should
 also give them opportunities to interact with the Specialty mechanics of
-their chosen Combat Skills.
+their chosen Combat Styles.
 
 Distinctions and other features may grant additional Combat Cards beyond
 the normal seven. Unless the granting rule says otherwise, the character
@@ -1844,7 +1848,7 @@ Non-Combat Skills represent learned capabilities used during
 exploration, investigation, travel, social interaction, crafting, and
 other scenes outside structured combat.
 
-Unlike Combat Skills, Non-Combat Skills are freeform. Players create
+Unlike Combat Styles, Non-Combat Skills are freeform. Players create
 Skill names appropriate to their characters rather than selecting from a
 single universal list.
 
@@ -1865,16 +1869,16 @@ The GM approves the final name and scope of each Non-Combat Skill. When
 two Skills appear to overlap heavily, clarify what each one covers
 before play begins.
 
-## Signature Equipment
+## Inventory
 
-Signature Equipment represents the weapons, armor, tools, and
+Inventory represents the weapons, armor, tools, and
 specialized gear a character reliably maintains and begins each
 adventure prepared to use. These are the items important enough to
 receive a permanent place on the character sheet and provide defined
 mechanical benefits.
 
-A starting character has a **Signature Equipment Limit of 4**, allowing
-them to maintain up to four Signature Items. Each item counts once
+A starting character has an **Inventory Limit of 4**, allowing
+them to maintain up to four Inventory Items. Each item counts once
 against this Limit, regardless of its Cost. A Two-Handed weapon, suit of
 armor, shield, or complete equipment kit each counts as one item.
 
@@ -1883,19 +1887,19 @@ required to obtain and maintain it. A character may normally select an
 item only when its Cost is equal to or lower than their Reach.
 
 Reach is not spent, and the Costs of different items are not added
-together. A character with Reach 5 and a Signature Equipment Limit of 4
+together. A character with Reach 5 and an Inventory Limit of 4
 could therefore maintain four Cost 5 items.
 
 Some features may grant an item that does not count against the
-Signature Equipment Limit or allow access to an item whose Cost exceeds
+Inventory Limit or allow access to an item whose Cost exceeds
 the character's Reach. Such exceptions are stated by the feature that
 provides them.
 
-### Choosing Signature Equipment
+### Choosing Inventory
 
-Choose Signature Equipment after determining the character's Reach,
-Combat Skills, Combat Cards, and intended approach to play. Select up to
-your limit of Signature Items. Each item must normally have a Cost no
+Choose Inventory after determining the character's Reach,
+Combat Styles, Combat Cards, and intended approach to play. Select up to
+your limit of Inventory Items. Each item must normally have a Cost no
 greater than the character's Reach, and the character must meet any
 requirements stated in its profile.
 
@@ -1914,7 +1918,7 @@ other values.
 These examples are not official builds and are not meant to be treated
 as prescribed paths---they are simply illustrations. The Essence System
 does not lock a character into a class. A character is the sum of their
-choices: Attributes, Combat Skills, Expertises, Distinction, and Combat
+choices: Attributes, Combat Styles, Expertises, Distinction, and Combat
 Cards. If you are staring at a blank character sheet and wondering how
 those pieces fit together, the examples below show how a concept becomes
 a build. Steal what works, ignore what doesn't, and bring your own idea
@@ -1922,13 +1926,13 @@ to the table.
 
 Each example walks through the same decisions made during character
 creation: where to place your Attribute Points, where to place your
-Combat Skill Points, which Distinction to take, and which Expertises to
+Combat Style Points, which Distinction to take, and which Expertises to
 choose. Non-Combat Skills, Heritage, and Career are left open, since
 those should come from the character's story rather than a template.
-The sample Combat Skill spreads below are drawn directly from the
-source material and occasionally total more than the 5 Combat Skill
+The sample Combat Style spreads below are drawn directly from the
+source material and occasionally total more than the 5 Combat Style
 Points--- or exceed the Rank 2 starting cap---a starting character
-receives; treat them as conceptual illustrations of how a Combat Skill
+receives; treat them as conceptual illustrations of how a Combat Style
 combination plays, not as literal starting arrays.
 
 ### The Warrior
@@ -1947,7 +1951,7 @@ Resilience and half-cost closing movement on your first turn. Gifted is
 the alternative if you want to open Gestalt and fold adaptive
 transformations into your fighting later.
 
-**Combat Skills:** Prowess is your primary, at Rank 3. Round out with
+**Combat Styles:** Prowess is your primary, at Rank 3. Round out with
 Cunning for dirty fighting and openings, and a point in Leadership to
 rally when the fight turns. Sample spread: Prowess 3, Cunning 2,
 Leadership 1, Ballistics 1.
@@ -1972,7 +1976,7 @@ Performance's +1 Resilience is worth real value on a tank. Summoner is
 the alternative if you want a protector who also heals and summons
 support, though it splits your focus.
 
-**Combat Skills:** Prowess stays your main Skill, because you are still
+**Combat Styles:** Prowess stays your main Skill, because you are still
 hitting people with weapons. Leadership is secondary for holding the
 line and covering allies. A point in Cunning covers battlefield
 awareness. Sample spread: Prowess 3, Leadership 2, Cunning 2.
@@ -1997,7 +2001,7 @@ everything else 1.
 on the extra Prowess Expertise and cards, plus Peak Performance's
 first-turn mobility.
 
-**Combat Skills:** Prowess is still your Combat Skill, but your style
+**Combat Styles:** Prowess is still your Combat Style, but your style
 leans on movement and precision rather than brute force. A point in
 Cunning gives you setups for your own big hits. Sample spread: Prowess
 3, Cunning 2, Leadership 1, Ballistics 1.
@@ -2022,7 +2026,7 @@ second Contingency each round. Psyker is the alternative if you want
 psionic tricks layered onto the roguish kit, though it makes a very
 different character.
 
-**Combat Skills:** Cunning is primary. Prowess is secondary for when
+**Combat Styles:** Cunning is primary. Prowess is secondary for when
 stealth fails and you need to put a blade in someone. A point in
 Ballistics covers thrown weapons and traps. Sample spread: Cunning 3,
 Prowess 2, Ballistics 1, Leadership 1.
@@ -2036,7 +2040,7 @@ fallback when a job goes loud.
 *Concept:* Battlefield controller. You see the whole board and make sure
 everyone on your side is in the right place at the right time.
 
-**Attributes:** Intellect and Resolve feed both your Combat Skills and
+**Attributes:** Intellect and Resolve feed both your Combat Styles and
 your Focus, which you burn giving orders and setting up allies. Presence
 is a reasonable third if you want your Leadership to hit harder. Sample
 spread: Intellect 3, Resolve 3, Presence 2, everything else 1.
@@ -2047,7 +2051,7 @@ Dilettante is the alternative for a generalist commander who spreads
 across several Skills rather than specializing, and whose Broad Reserves
 keeps every pool deep.
 
-**Combat Skills:** Cunning and Leadership split evenly---Cunning for
+**Combat Styles:** Cunning and Leadership split evenly---Cunning for
 tactical tricks and positioning, Leadership for directing allies and
 controlling morale. A point in Ballistics rounds you out at range.
 Sample spread: Cunning 3, Leadership 3, Ballistics 1.
@@ -2071,7 +2075,7 @@ fantasy through telepathy and surface reads. Strategist is the
 non-magical option for a purely skill-based infiltrator. Marksman fits a
 sniper-first take.
 
-**Combat Skills:** Cunning is primary. Ballistics is secondary for the
+**Combat Styles:** Cunning is primary. Ballistics is secondary for the
 sniper angle, or Psionics if you took Psyker. A point in Prowess covers
 close-quarters emergencies. Sample spread (Psyker path): Cunning 2,
 Psionics 3, Prowess 1, Ballistics 1. Sample spread (Strategist path):
@@ -2097,7 +2101,7 @@ store two rolled results as Authority and choose which to spend.
 Summoner is the alternative if you want real summoning and healing
 alongside the social kit.
 
-**Combat Skills:** Leadership is your bread and butter. If you took
+**Combat Styles:** Leadership is your bread and butter. If you took
 Summoner, put points in Calling too. Otherwise spread into Cunning for
 versatility or Prowess for self-defense. Sample spread: Leadership 3,
 Calling 2, Prowess 1, Cunning 1.
@@ -2123,7 +2127,7 @@ Manifestations. Invoker is the alternative if your conviction takes the
 form of rites and curses through Ritualism. Orator works for a purely
 inspirational take without the supernatural kit.
 
-**Combat Skills:** Leadership and Calling, or Ritualism if you took
+**Combat Styles:** Leadership and Calling, or Ritualism if you took
 Invoker. A point in Prowess keeps you functional in melee. Sample
 spread: Leadership 2, Calling 3, Prowess 1, Ritualism 1.
 
@@ -2147,7 +2151,7 @@ and Commanding Authority. Dilettante is the alternative for an envoy
 whose strength is breadth across many fields rather than one deep
 specialty.
 
-**Combat Skills:** Leadership is primary. The rest depends on how
+**Combat Styles:** Leadership is primary. The rest depends on how
 hands-on you want to be. Calling gives you support tools, Cunning gives
 you tactical tricks, Ballistics keeps you effective at range. Sample
 spread: Leadership 3, Cunning 2, Ballistics 1, Calling 1.
@@ -2170,7 +2174,7 @@ survive when something gets past your spells. Sample spread: Intellect
 grants Elemental Versatility---the first time you use a card of a given
 element in an encounter, gain an additional Surge for that action.
 
-**Combat Skills:** Magecraft is your entire game plan. Everything else
+**Combat Styles:** Magecraft is your entire game plan. Everything else
 is backup. A couple of points in Cunning or Prowess cover what happens
 when you run dry or something closes the distance. Sample spread:
 Magecraft 3, Cunning 2, Prowess 2.

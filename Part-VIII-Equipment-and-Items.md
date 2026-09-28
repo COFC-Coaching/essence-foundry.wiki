@@ -24,31 +24,31 @@ Unlike equipment systems where each weapon is simply replaced by another weapon 
 
 The goal is eventually to possess many good options, while still being unable to bring every option with you.
 
-## The Armory and Your Signature Loadout
+## The Armory and Your Inventory
 
 Your **Armory** is the collection of permanent equipment you keep maintained between Adventures. An Armory does not have to be a literal room full of weapons — depending on the character and setting, it might represent equipment stored at home, a professional supply cache, a traveling collection, organizational equipment assigned to you, a workshop, a vehicle full of gear, or some other arrangement.
 
 Your **Armory Limit** determines how much equipment you can keep reliably maintained. A starting character normally has an Armory Limit of **8**. Armory Limit is not a physical storage limit — it represents the ongoing burden of keeping equipment serviced, sharpened, supplied, calibrated, replenished, repaired through ordinary wear, and otherwise ready to be used when needed. You may technically own more objects than your Armory can support, but equipment outside that maintained capacity is not assumed to remain Adventure-ready. Armory Limit can increase as your character's economic resources and other character options improve.
 
-Your Armory represents what you maintain. Your **Signature Item Limit** represents what you normally prepare for an Adventure. A starting character normally has a Signature Item Limit of **4**. Before an Adventure, choose equipment from your Armory up to your Signature Limit — this equipment forms your **Signature Loadout**.
+Your Armory represents what you maintain. Your **Inventory Limit** represents what you normally prepare for an Adventure. A starting character normally has an Inventory Limit of **4**. Before an Adventure, choose equipment from your Armory up to your Inventory Limit — this equipment forms your **Inventory**.
 
-Your Signature Loadout might include Armor, a Melee Weapon, a Guard, and a Medical Toolkit — or Armor, a Ranged Weapon, an Implement, and a Consumable Kit — or any other combination your character can reasonably use. There is no universal correct loadout. Different Adventures reward different preparation.
+Your Inventory might include Armor, a Melee Weapon, a Guard, and a Medical Toolkit — or Armor, a Ranged Weapon, an Implement, and a Consumable Kit — or any other combination your character can reasonably use. There is no universal correct loadout. Different Adventures reward different preparation.
 
-### Armory and Signature Capacity
+### Armory and Inventory Capacity
 
-A complete item normally occupies **1 Armory slot**, or when prepared, **1 Signature slot**. Loose modular Components can also be maintained or prepared: a loose Chassis occupies **½ slot**, a loose Fitting occupies **½ slot**, and an Augment currently occupies **0 slots**.
+A complete item normally occupies **1 Armory slot**, or when prepared, **1 Inventory slot**. Loose modular Components can also be maintained or prepared: a loose Chassis occupies **½ slot**, a loose Fitting occupies **½ slot**, and an Augment currently occupies **0 slots**.
 
 This means a character may choose between bringing another complete item or using the same capacity to carry spare Components. For example, one complete weapon costs 1 slot, while one spare Chassis plus one spare Fitting also costs 1 slot together. This allows characters to prepare for flexibility without requiring a detailed weight-and-encumbrance system.
 
 ### Physical Carrying
 
-Essence does not use Armory or Signature capacity as literal kilograms of carrying weight. If it is reasonable for your character to carry something, the rules generally assume they can. A suit of armor and a Toolkit may both occupy one Signature slot even though their actual size and weight are very different — the limits represent maintenance and Adventure readiness, not an attempt to simulate backpack volume.
+Essence does not use Armory or Inventory capacity as literal kilograms of carrying weight. If it is reasonable for your character to carry something, the rules generally assume they can. A suit of armor and a Toolkit may both occupy one Inventory slot even though their actual size and weight are very different — the limits represent maintenance and Adventure readiness, not an attempt to simulate backpack volume.
 
 The fiction still matters. A character cannot carry a wagon, six suits of armor, and a siege engine simply because the slot mathematics happen to permit it. Use common sense where physical circumstances matter.
 
-### Bringing More Than Your Signature Limit
+### Bringing More Than Your Inventory Limit
 
-Signature Limit is a normal operating limit, not an absolute prohibition. You can prepare additional equipment by spending extra resources to support it. The current standard is: spend **1 Temporary Influence** for each additional full Signature slot you prepare beyond your normal limit.
+Inventory Limit is a normal operating limit, not an absolute prohibition. You can prepare additional equipment by spending extra resources to support it. The current standard is: spend **1 Temporary Influence** for each additional full Inventory slot you prepare beyond your normal limit.
 
 This represents whatever additional expense makes sense in the setting — additional maintenance, short-term rental, expedited service, specialized transportation, extra ammunition, outside logistical support, requisition, or simply paying more than your normal circumstances comfortably support. Once prepared, that additional equipment remains available for the Adventure. There is no separate universal hard maximum — your available resources and the fiction provide the practical limits.
 
@@ -56,7 +56,9 @@ If you regain meaningful access to your Armory during an Adventure, you may chan
 
 ### Accessing Your Armory
 
-You can freely reorganize your Armory equipment whenever you have meaningful access to it. If you return home, reach your base, open your equipment cache, or otherwise regain access to your stored gear, you may change your Signature Loadout, exchange compatible Fittings, move Augments, change armor, rebuild modular equipment, and prepare different equipment.
+You can freely reorganize your Armory equipment whenever you have meaningful access to it. If you return home, reach your base, open your equipment cache, or otherwise regain access to your stored gear, you may change your Inventory, exchange compatible Fittings, move Augments, change armor, rebuild modular equipment, and prepare different equipment — with one restriction: an item you actually **used** this Adventure has its Inventory allocation committed for the rest of the Adventure, even if it is later stored, lent, depleted, lost, or replaced. Only an item you **never used** this Adventure can freely transfer its allocation to an equal-capacity replacement on Armory access.
+
+Armory access is inclusive of your Inventory, not additional to it — an 8-slot Armory does not mean 8 slots in reserve plus your normal Inventory Limit on top; the Inventory you prepare is drawn from, and counted against, that same Armory capacity.
 
 Armory access is fictional. Reaching a random town does not teleport the custom equipment you left hundreds of miles away — but if your gear is actually accessible, the rules do not artificially prevent you from using it.
 
@@ -132,15 +134,15 @@ An Implement consists of a **Focus**, an **Interface**, and any Augments. Implem
 
 ### Toolkits
 
-Toolkits are not modular equipment. A **Toolkit** is a complete Signature Item containing the specialized tools necessary for a broad category of work — examples might include Medical, Technical, Investigation, Infiltration, Survival, Fabrication, Ritual, or Configuration.
+Toolkits are not modular equipment. A **Toolkit** is a complete Inventory Item containing the specialized tools necessary for a broad category of work — examples might include Medical, Technical, Investigation, Infiltration, Survival, Fabrication, Ritual, or Configuration.
 
 Toolkits should be broad enough that characters do not need to maintain dozens of nearly identical sets. However, the correct Toolkit matters — a Medical Toolkit does not substitute for an Infiltration Toolkit simply because both contain specialized tools. Toolkits normally provide capability, not a numerical bonus. When specialized tools are genuinely necessary, lacking the correct Toolkit may make a task impossible to perform properly; in other situations, improvisation may be possible but slower, less effective, or riskier. The circumstances determine which applies. Toolkits do not have Uses — ordinary reusable equipment does not stop working because it has been used several times.
 
 ### Consumable Kits
 
-**Consumable Kits** are also non-modular Signature Items. A Consumable Kit represents a maintained collection of expendable equipment with a fixed purpose — examples might include a Potion Belt, Recovery Kit, Field Medicine Kit, Demolition Kit, Toxin Kit, or Ward Kit. A Consumable Kit is not a generic container that can be freely filled with any consumable in the game; each Kit has its own identity and abilities.
+**Consumable Kits** are also non-modular Inventory Items. A Consumable Kit represents a maintained collection of expendable equipment with a fixed purpose — examples might include a Potion Belt, Recovery Kit, Field Medicine Kit, Demolition Kit, Toxin Kit, or Ward Kit. A Consumable Kit is not a generic container that can be freely filled with any consumable in the game; each Kit has its own identity and abilities.
 
-Consumable Kits commonly grant one or more Equipment Cards. These abilities have limited **Uses**. Unless specifically stated otherwise, Consumable Kit Uses fully refresh at the end of the Adventure — representing restocking, replacing, recreating, or otherwise replenishing the Kit. If you reach an appropriate source of supplies during an Adventure, you may be able to replenish it early by spending Temporary Influence. You may maintain multiple copies of the same Consumable Kit; each copy occupies its own Armory and Signature capacity normally.
+Consumable Kits commonly grant one or more Equipment Cards. These abilities have limited **Uses**. Unless specifically stated otherwise, Consumable Kit Uses fully refresh at the end of the Adventure — representing restocking, replacing, recreating, or otherwise replenishing the Kit. If you reach an appropriate source of supplies during an Adventure, you may be able to replenish it early by spending Temporary Influence. You may maintain multiple copies of the same Consumable Kit; each copy occupies its own Armory and Inventory capacity normally.
 
 ## Equipment Tier
 
@@ -184,7 +186,7 @@ Every Chassis has at least **1 Augment Mount**. A character who discovers an app
 
 ### Augment Ownership
 
-Augments do not normally consume Armory or Signature slots, and they generally require little or no routine maintenance. Once acquired, an Augment usually remains part of your permanent collection unless it is traded, given away, lost, stolen, or otherwise removed through play. Characters normally begin with no Augments — a Background may provide one as an exception. This allows Augments to become a new layer of character growth introduced through play.
+Augments do not normally consume Armory or Inventory slots, and they generally require little or no routine maintenance. Once acquired, an Augment usually remains part of your permanent collection unless it is traded, given away, lost, stolen, or otherwise removed through play. Characters normally begin with no Augments — a Background may provide one as an exception. This allows Augments to become a new layer of character growth introduced through play.
 
 ### Function and Support Augments
 
@@ -216,20 +218,22 @@ Turning an existing Link On or Off is designed to be extremely quick — you are
 
 Augments use broad compatibility requirements. Common categories include Weapon, Armor, Guard, Implement, and Any — an Augment may be compatible with several categories. Some may also include a simple requirement such as "Requires ranged equipment," "Requires a two-handed item," or "Requires Tier 3+ Chassis." Compatibility is printed directly on the Augment; there is no large universal compatibility chart.
 
-## Reconfiguring Equipment
+## Reconfigure
 
-Modular equipment can be changed during an Adventure if you actually have the replacement Component or Augment available. Different changes require different amounts of effort:
+**Reconfigure** is a Basic Action covering every way you rearrange your gear mid-Adventure: readying a stowed item, stowing a readied one, recovering an item from where it fell, handing an item to another character, or swapping an installed Component or Augment for another you have on hand. Reconfigure costs a flat **3 Action dice** no matter which of those you're doing — Augment and Fitting swaps are no longer split into a cheaper 1-die tier and a costlier 3-die tier; both now cost the same 3 dice.
 
-- **Link Changes** — changing an active Link is extremely fast. You are not physically replacing anything.
-- **Augment Changes** — Augments are intentionally easier to replace than major Components. The current standard is: burn 1 Action die to exchange an installed Augment for another compatible Augment you have available.
-- **Fitting Changes** — how quickly a Fitting can be changed depends on what it represents. Some are deliberately designed for rapid replacement (a ranged Payload, for example, might be exchanged very quickly), while other Fittings require substantial disassembly. As a general guideline: a Simple Fitting Change costs approximately 1 Action die, while a Structural Fitting Change costs approximately 3 Action dice. The specific Fitting may state otherwise.
-- **Chassis Changes** — changing the Chassis generally means rebuilding or replacing the item itself. This normally happens during Recovery, Downtime, or another period with sufficient time.
+- **Link Changes** — changing an active Link is extremely fast and free. You are not physically replacing anything.
+- **Augment Changes** — burn 3 Action dice (a full Reconfigure) to exchange an installed Augment for another compatible Augment you have available.
+- **Fitting Changes** — every Fitting Change costs the same flat 3 Action dice via Reconfigure. Whether a Fitting is **Simple** or **Structural** no longer changes its cost — it instead determines whether the swap can be made mid-Combat at all: a Structural Fitting Change attempted mid-Combat is discouraged (a GM should generally rule it out-of-Combat-only), while a Simple Fitting Change can be made freely in either context. The specific Fitting may state otherwise.
+- **Chassis Changes** — changing the Chassis generally means rebuilding or replacing the item itself. This normally happens during Recovery, Downtime, or another period with sufficient time, and does not use Reconfigure.
 
-Changing equipment Components does not normally require a roll. If you have the Components, access, and time necessary to perform the change, you do it.
+Reconfiguring equipment does not normally require a roll. If you have the Components, access, and time necessary to perform the change, you do it — Reconfigure's cost is the 3 Action dice, not a die roll.
+
+**Release** lets you drop a held item with no cost — it falls where you released it, ready to be picked up (by you or anyone else) later.
 
 ### Spare Components
 
-Loose Chassis and Fittings can be maintained in your Armory or prepared as part of your Signature Loadout. Because each loose Component occupies half a slot, field flexibility has a real preparation cost — you might choose to bring another complete weapon, or two additional Fittings, or one Chassis and one Fitting. These choices allow different characters to approach preparation differently.
+Loose Chassis and Fittings can be maintained in your Armory or prepared as part of your Inventory. Because each loose Component occupies half a slot, field flexibility has a real preparation cost — you might choose to bring another complete weapon, or two additional Fittings, or one Chassis and one Fitting. These choices allow different characters to approach preparation differently.
 
 Reconfiguration only helps if you actually brought the pieces you need. An alternate Handling sitting at home cannot be installed in the middle of an Encounter.
 
@@ -253,7 +257,7 @@ When an Action uses equipment, designate the relevant item as its **Source**. On
 
 **Reach** represents the economic resources your character can reliably call upon. Depending on the setting, this may include wealth, income, credit, connections, political influence, patronage, organizational support, logistics, or other forms of economic power. Reach functions somewhat like economic Resilience — ordinary economic pressure can be absorbed without threatening your immediate resources, while demands beyond what your Reach can comfortably support begin consuming Temporary Influence. Reach refreshes primarily on the scale of an Adventure rather than moment to moment. The detailed economic rules determine exactly how this is resolved.
 
-**Temporary Influence** represents expendable economic leverage gained during play. It may come from Adventure rewards, favors, bounties, valuable loot, recovered resources, successful deals, political support, or similar windfalls. Temporary Influence belongs to the individual character — when spent, it is gone. It might be used for exceeding Signature Limit, temporarily obtaining equipment, replenishing Consumable Kits, paying significant costs, commissioning available work, or other unusual expenditures.
+**Temporary Influence** represents expendable economic leverage gained during play. It may come from Adventure rewards, favors, bounties, valuable loot, recovered resources, successful deals, political support, or similar windfalls. Temporary Influence belongs to the individual character — when spent, it is gone. It might be used for exceeding Inventory Limit, temporarily obtaining equipment, replenishing Consumable Kits, paying significant costs, commissioning available work, or other unusual expenditures.
 
 Temporary Influence is deliberately abstract. Instead of tracking the exact price of every recovered sword, gemstone, machine part, or piece of artwork, the GM may simply tell you how much Temporary Influence the valuable haul provides once converted into useful resources.
 
@@ -273,7 +277,7 @@ Information is valuable because it improves preparation. Before an Adventure, ch
 
 Long Adventures may include towns, headquarters, friendly settlements, supply depots, workshops, or other places where characters can obtain resources. When you genuinely regain access to your own Armory, you may repack normally. When you have access to suppliers but not your own stored equipment, you may instead temporarily acquire available equipment, replenish supplies, or make other purchases using Reach and Temporary Influence as appropriate. The fiction determines what is actually accessible.
 
-Essence does not track normal durability. You do not record a sword's durability as a fraction out of 100 or make routine repair rolls — normal maintenance, sharpening, replacement pieces, calibration, ammunition, and wear are already represented by your Armory, Signature Limit, Reach, and other equipment rules. Equipment can still be stolen, lost, deliberately destroyed, or affected by specific exceptional abilities — these are meaningful events, not routine bookkeeping. An important piece of stolen equipment should normally create a problem to solve or an opportunity to recover it, rather than casually erasing months of character progression.
+Essence does not track normal durability. You do not record a sword's durability as a fraction out of 100 or make routine repair rolls — normal maintenance, sharpening, replacement pieces, calibration, ammunition, and wear are already represented by your Armory, Inventory Limit, Reach, and other equipment rules. Equipment can still be stolen, lost, deliberately destroyed, or affected by specific exceptional abilities — these are meaningful events, not routine bookkeeping. An important piece of stolen equipment should normally create a problem to solve or an opportunity to recover it, rather than casually erasing months of character progression.
 
 Enemies possess whatever equipment they actually use. If an opponent attacked you with a weapon, that weapon generally exists when the Encounter ends unless something in the fiction says otherwise. This does not guarantee that every enemy item is valuable, useful, compatible, desirable, or worth maintaining — the item simply exists. What you choose to do with it is part of the equipment game.
 

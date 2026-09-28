@@ -625,22 +625,24 @@ next available space.
 
 ### Wound States
 
-Your overall **Wound State** is determined by the number of filled Core
-Wound spaces.
+Your overall **Wound State** is determined by the highest-severity Core
+Wound space you currently have filled — not by how many spaces are
+filled overall.
 
-| Core Wounds | State |
+| Highest Filled Core Wound | State |
 | --- | --- |
-| 0 | Unharmed |
-| 1–2 | Lightly Wounded |
-| 3–4 | Seriously Wounded |
-| 5 | Critically Wounded |
+| none | Unharmed |
+| Light | Lightly Wounded |
+| Serious | Seriously Wounded |
+| Critical | Critically Wounded |
 
 The amount of Damage dealt by one individual attack does not determine
-your Wound State — only the number of Core Wounds currently marked
-matters. A character who slowly accumulated three separate injuries and
-one who suffered three Core Wounds during one catastrophic turn are both
-Seriously Wounded, though the specific Wound Conditions they carry may
-be very different.
+your Wound State — only the severity of the worst Core Wound currently
+marked matters. A character who slowly accumulated a Light, then a
+second Light, then a Serious Wound is Seriously Wounded the moment that
+Serious space fills, even though two of their three Core Wounds are only
+Light — the specific Wound Conditions they carry may still differ from
+another character who reached the same Wound State by a different path.
 
 ### Wound Conditions
 
@@ -669,24 +671,31 @@ effects.
 
 ### Critical Wounds and the Death Track
 
-Filling the fifth Core Wound makes the character Critically Wounded and
-activates the **Death Track**. A Critical Wound does not automatically
-knock the character unconscious, and it does not kill them immediately
-— the character remains capable of acting unless another effect says
-otherwise. The Death Track represents the fact that the character's
-condition is now actively deteriorating.
+Filling every Core Wound space — which, since spaces fill in order, means
+filling the last (Critical) one — makes the character Critically Wounded
+and activates the **Death Track**, entering the **Dying** state. A
+Critical Wound does not automatically knock the character unconscious,
+and it does not kill them immediately — the character remains capable of
+acting unless another effect says otherwise. The Death Track represents
+the fact that the character's condition is now actively deteriorating.
 
-**The Death Track** contains five steps. While the Critical Wound
-remains untreated, advance the Death Track by 1 step at the start of
-each of your Turns. Each additional Wound suffered while already
-Critically Wounded advances the Death Track by 1 step immediately;
-those additional Wounds do not create additional Core Wounds because the
-track is already full. Reaching the final step causes death.
+**The Death Track** contains five steps for most characters (the
+Deathless run to seven instead — see their Species entry). While Dying,
+advance the Death Track by 1 step at the start of each of your Turns.
+Each additional Wound suffered while already Critically Wounded also
+advances the Death Track by 1 step immediately; those additional Wounds
+do not create additional Core Wounds because the track is already full.
+Playing an Action or Reaction Card while Dying advances the Death Track
+by 1 more the first time you do so in a given Round, on top of the usual
+Turn-start advance — acting while dying is a genuine gamble, not a free
+action. Reaching the final step causes death.
 
-Treatment can freeze the Death Track at its current position. Freezing
-the Death Track does not remove the Critical Wound or its Wound
-Condition — it stops the immediate countdown. The detailed treatment and
-recovery rules appear with Healing and Downtime.
+Treatment can move the Death Track to **Stabilized**, holding it at its
+current position. Stabilizing the Death Track does not remove the
+Critical Wound or its Wound Condition — it stops the immediate countdown.
+An additional Wound landing on an already-full Core Wound track breaks a
+Stabilized character back to Dying. The detailed treatment and recovery
+rules appear with Healing and Downtime.
 
 ### Recovering Core Wounds
 
@@ -716,9 +725,16 @@ Conditions from flavor. Being hit by fire does not automatically cause
 Burning. Being thrown to the ground does not automatically create a
 named Condition unless the effect says the creature becomes Prone or the
 circumstances directly require it. Different Conditions can exist on the
-same creature at the same time. If repeated applications of the same
-Condition have a special interaction, use that Condition's specific
-entry.
+same creature at the same time. Differently named Conditions stack
+freely. The same named ordinary Condition does not stack with itself —
+reapplying it refreshes its duration rather than increasing its
+magnitude, unless that Condition's specific entry says otherwise.
+
+A Condition restricts only the capability its own entry actually names.
+It is never a general-purpose way to skip a character's Turn — a
+character under a Condition still takes their Actions, Reactions, and
+Movement normally except for whatever that Condition specifically
+restricts.
 
 ### Ordinary Conditions and Wound Conditions
 

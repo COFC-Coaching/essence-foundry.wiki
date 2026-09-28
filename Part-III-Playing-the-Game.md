@@ -371,7 +371,7 @@ different strengths understand how they expect to cooperate.
 ### Preparing Equipment
 
 Planning is also where characters decide what equipment they intend to
-bring. Characters with access to their Armories select their Signature
+bring. Characters with access to their Armories select their Inventory
 Loadouts for the Adventure ahead — armor suited to an expected threat, a
 particular weapon, a Guard, an Implement, an appropriate Toolkit, a
 Consumable Kit, spare Components, or another useful piece of equipment.
@@ -1434,8 +1434,8 @@ It is normally resolved between Adventures alongside Downtime rather
 than during active Adventure pressure.
 
 Advancement may allow characters to improve Skills, gain new Actions and
-Reactions, deepen Specialties, gain Passive Features, improve Signature
-Equipment, increase Attributes or Resources where appropriate, and
+Reactions, deepen Specialties, gain Passive Features, improve their
+Inventory, increase Attributes or Resources where appropriate, and
 otherwise expand what they are capable of doing. The mechanical rules
 determine what changes; Downtime provides room to decide what that
 growth means for the character. Perhaps they trained. Perhaps experience

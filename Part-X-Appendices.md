@@ -6,9 +6,9 @@
 
 This section collects supplemental references, supporting tables, terminology, and other material useful during play.
 
-## Appendix A: Combat Skill Reference
+## Appendix A: Combat Style Reference
 
-This appendix collects every Combat Skill's Expertises and Action Subtypes in one place. Expertises are the training keywords that qualify a character to learn a skill's cards. Action Subtypes are the permanent classification printed on each card that ties it to the skill's specialty. Each skill has seven of each, and every skill also uses Reaction as a universal eighth subtype. That is 63 Expertises and 63 Action Subtypes, plus the shared Reaction subtype, for 72 subtype slots in all.
+This appendix collects every Combat Style's Expertises and Action Subtypes in one place. Expertises are the training keywords that qualify a character to learn a skill's cards. Action Subtypes are the permanent classification printed on each card that ties it to the skill's specialty. Each skill has seven of each, and every skill also uses Reaction as a universal eighth subtype. That is 63 Expertises and 63 Action Subtypes, plus the shared Reaction subtype, for 72 subtype slots in all.
 
 ### Prowess
 

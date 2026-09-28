@@ -38,7 +38,7 @@ A group might begin by speaking with someone, discover something important durin
 
 ### Tactical Combat
 
-Combat is the most mechanically detailed part of Essence. Players manage positioning, dice, Resources, equipment, Actions, Reactions, Defenses, and the individual mechanics of their Combat Skills. The purpose of that detail is to create tactical decisions.
+Combat is the most mechanically detailed part of Essence. Players manage positioning, dice, Resources, equipment, Actions, Reactions, Defenses, and the individual mechanics of their Combat Styles. The purpose of that detail is to create tactical decisions.
 
 A character may need to decide whether to spend heavily now or preserve strength for later, whether to attack or protect an ally, whether to preserve dice for a Reaction, whether to move into danger for a better position, or whether an enemy is important enough to justify using a limited ability. Combat is therefore not intended to become a repeated exchange of basic attacks until one side can no longer continue. What a player chooses to do should matter, and so should what the other members of the Team are doing — characters with different strengths are expected to create opportunities for one another, cover weaknesses, and combine abilities in ways that make the group more effective than its members would be alone.
 
@@ -74,9 +74,9 @@ As characters advance, they gain additional options and combinations. Advancemen
 
 Essence does not place characters into predetermined classes. A character is built from several independent choices that describe what they are, where they came from, what they can do, and how they have chosen to develop.
 
-Species and Heritage describe important parts of the character's origin. Attributes establish fundamental capabilities. Distinction, Combat Skills, Expertises, and Combat Cards shape how the character functions in battle. Career and Non-Combat Skills establish areas of competence beyond Combat. Equipment adds another layer of preparation and capability. None of these choices determines the rest.
+Species and Heritage describe important parts of the character's origin. Attributes establish fundamental capabilities. Distinction, Combat Styles, Expertises, and Combat Cards shape how the character functions in battle. Career and Non-Combat Skills establish areas of competence beyond Combat. Equipment adds another layer of preparation and capability. None of these choices determines the rest.
 
-Two characters may both specialize in Prowess and have almost nothing else in common. One might be a heavily protected combatant who fights beside allies. Another might be a mobile duelist who controls when and where they engage. A third might combine Prowess with supernatural abilities and approach the same Combat Skill in an entirely different way. Specialization is rewarded, but characters are free to combine different domains and disciplines.
+Two characters may both specialize in Prowess and have almost nothing else in common. One might be a heavily protected combatant who fights beside allies. Another might be a mobile duelist who controls when and where they engage. A third might combine Prowess with supernatural abilities and approach the same Combat Style in an entirely different way. Specialization is rewarded, but characters are free to combine different domains and disciplines.
 
 Character Creation gives you pieces. What you build from them is up to you.
 

@@ -16,7 +16,7 @@ Every Essence character is built around three equally important domains. **Physi
 
 These are not separate forms of play. Physical does not mean Combat, Mental does not mean Exploration, and Spiritual does not mean Roleplay — a battle may challenge all three, and so may an investigation, expedition, negotiation, supernatural encounter, or political crisis.
 
-Characters are also not confined to predetermined classes. Species, Heritage, Distinction, Attributes, Combat Skills, Expertises, Combat Cards, Non-Combat Skills, Passive Features, and equipment combine to determine what a character can do, and two characters who invest in the same Combat Skill may still operate very differently because of the other choices they make.
+Characters are also not confined to predetermined classes. Species, Heritage, Distinction, Attributes, Combat Styles, Expertises, Combat Cards, Non-Combat Skills, Passive Features, and equipment combine to determine what a character can do, and two characters who invest in the same Combat Style may still operate very differently because of the other choices they make.
 
 Starting characters are intended to already function as the characters they were created to be. Advancement expands their options, strengthens existing approaches, and opens new ones, rather than requiring characters to wait before their basic concept begins working.
 
@@ -139,7 +139,7 @@ The following Parts provide more detailed rules when those parts of play become 
 
 **Part VIII: Equipment and Items** covers weapons, armor, tools, consumables, modular equipment, preparation, and the equipment characters accumulate over a Campaign.
 
-**Part IX: Combat Cards** collects the Actions and Reactions available to characters, organized by Combat Skill, for reference during play.
+**Part IX: Combat Cards** collects the Actions and Reactions available to characters, organized by Combat Style, for reference during play.
 
 **Part X: Appendices** collects rules intended primarily for quick lookup, including Conditions, keywords, supporting tables, and other reference material.
 
